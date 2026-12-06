@@ -1,5 +1,5 @@
 {
-  "maintenance": false,
+  "maintenance": true,
   "message": "Sistem bakımda, lütfen daha sonra tekrar deneyin.\nSystem is under maintenance, please try again later.",
   "lib_version": "v7.4",
   "update_note": "Yeni Versiyon v7.4 hazır! / New version V7.4 is ready!",
