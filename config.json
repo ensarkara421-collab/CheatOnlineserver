@@ -1,8 +1,8 @@
 {
   "maintenance": false,
   "message": "Sistem bakımda, lütfen daha sonra tekrar deneyin.\nSystem is under maintenance, please try again later.",
-  "lib_version": "v10.2",
-  "update_note": "Yeni Versiyon v10.2 hazır! / New version V10.2 is ready!",
+  "lib_version": "v19.2",
+  "update_note": "Yeni Versiyon v19.2 hazır! / New version V19.2 is ready!",
   "lib_url": "https://raw.githubusercontent.com/ensarkara421-collab/CheatOnlineserver/main/libAli.so",
   "sha256": ""
 }
